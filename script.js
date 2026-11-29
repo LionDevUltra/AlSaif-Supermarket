@@ -8,8 +8,8 @@ const STORE_DATA = {
   whatsappNumber: "919876543210", // Country code + number, no '+' or spaces
   phoneDisplay: "+91 98765 43210",
   email: "orders@alsaifsupermarket.in",
-  address: "Shop No. 1–4, Main Market Road, Near City Bus Stand, Your City – 400001",
-  hours: "Monday – Sunday: 7:30 AM to 10:30 PM (Open all holidays)",
+  address: "AL SAIF SUPERMARKET, Near Jama Masjid, Qila Road, Firdaus Nagar, Aligarh-202001, Uttar Pradesh",
+  hours: "Monday – Sunday: 9:30 AM to 10:30 PM (Open all holidays)",
   freeDeliveryMin: "₹499",
   deliveryTime: "45 Min",
   productCount: "4,500+",
