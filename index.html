@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="page-title">Al-Saif Supermarket | Fresh Groceries & Fast Home Delivery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement-bar" id="announcement-text"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand">
+        <span class="brand-badge" id="brand-initials"></span>
+        <div class="brand-text">
+          <span class="brand-name" id="brand-name"></span>
+          <span class="brand-sub">SUPERMARKET</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#departments">Departments</a>
+        <a href="#offers">Weekly Offers</a>
+        <a href="#order-list">Quick Order</a>
+        <a href="#location">Visit Store</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="nav-phone" id="call-link">Call Store</a>
+        <a href="#order-list" class="btn btn-primary btn-sm">Order via WhatsApp</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="pill">Neighborhood Trusted Grocery Store</span>
+        <h1>Farm-Fresh Produce & Everyday Essentials, Delivered Fast.</h1>
+        <p>Stock up on premium grains, dairy, fresh fruits, imported snacks, and household supplies at honest wholesale-friendly prices.</p>
+        <div class="hero-cta">
+          <a href="#order-list" class="btn btn-primary">Send Grocery List</a>
+          <a href="#offers" class="btn btn-secondary">View Weekly Deals</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric">
+            <strong id="metric-products"></strong>
+            <span>Daily Products</span>
+          </div>
+          <div class="metric">
+            <strong id="metric-delivery"></strong>
+            <span>Local Delivery</span>
+          </div>
+          <div class="metric">
+            <strong id="metric-rating"></strong>
+            <span>Customer Rating</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80" alt="Fresh produce and aisles at the supermarket">
+          <div class="floating-badge">
+            <span class="badge-dot"></span>
+            <div>
+              <strong>Fresh Stock Arrived</strong>
+              <p id="restock-note"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="departments" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">SHOP BY AISLE</span>
+        <h2>Everything Your Household Needs</h2>
+        <p>Organized aisles stocked daily with trusted national brands and fresh local produce.</p>
+      </div>
+
+      <div class="dept-grid">
+        <div class="dept-card">
+          <div class="dept-img">
+            <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=600&q=80" alt="Fruits and Vegetables">
+          </div>
+          <div class="dept-body">
+            <h3>Fruits & Vegetables</h3>
+            <p>Crisp seasonal greens, organic herbs, and handpicked daily fruits.</p>
+          </div>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-img">
+            <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=600&q=80" alt="Grains and Spices">
+          </div>
+          <div class="dept-body">
+            <h3>Atta, Rice & Spices</h3>
+            <p>Aged Basmati rice, chakki fresh atta, cold-pressed oils, and whole masalas.</p>
+          </div>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-img">
+            <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=600&q=80" alt="Dairy and Bakery">
+          </div>
+          <div class="dept-body">
+            <h3>Dairy & Fresh Bakery</h3>
+            <p>Morning milk, paneer, curd, farm eggs, artisan breads, and rusks.</p>
+          </div>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-img">
+            <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=600&q=80" alt="Home and Personal Care">
+          </div>
+          <div class="dept-body">
+            <h3>Home & Personal Care</h3>
+            <p>Detergents, floor cleaners, skincare, baby care, and bath essentials.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="offers" class="section section-tint">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">LIMITED TIME SAVINGS</span>
+        <h2>This Week's Super Savers</h2>
+        <p>Updated every Monday. Show this page at billing or add to your WhatsApp order.</p>
+      </div>
+      <div class="offers-grid" id="offers-container"></div>
+    </div>
+  </section>
+
+  <section id="order-list" class="section">
+    <div class="container">
+      <div class="order-wrapper">
+        <div class="order-info">
+          <span class="section-tag">SKIP THE QUEUE</span>
+          <h2>Send Your Grocery List on WhatsApp</h2>
+          <p>Type the items you need, enter your delivery address, and send it straight to our store counter. We pack your order and confirm the bill before dispatch.</p>
+          <ul class="check-list">
+            <li>Pay via UPI, Cash, or Card on delivery</li>
+            <li>Easy doorstep exchange if anything isn't fresh</li>
+            <li id="delivery-perk"></li>
+          </ul>
+        </div>
+
+        <form class="order-form" id="whatsapp-form">
+          <h3>Quick WhatsApp Order</h3>
+          <div class="form-group">
+            <label for="cust-name">Your Name</label>
+            <input type="text" id="cust-name" placeholder="e.g., Rahul Sharma" required>
+          </div>
+          <div class="form-group">
+            <label for="cust-address">Delivery Address / Flat No.</label>
+            <input type="text" id="cust-address" placeholder="e.g., B-204, Green View Apartments" required>
+          </div>
+          <div class="form-group">
+            <label for="cust-items">Grocery Items & Quantities</label>
+            <textarea id="cust-items" rows="4" placeholder="1. Amul Taaza Milk - 2L&#10;2. Aashirvaad Atta - 5kg&#10;3. Brown Bread - 1 pack" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="whatsapp-submit-btn"></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="location" class="section section-dark">
+    <div class="container location-grid">
+      <div class="location-details">
+        <span class="section-tag tag-light">FIND US</span>
+        <h2 id="visit-heading"></h2>
+        <div class="info-block">
+          <h4>Proprietor</h4>
+          <p id="store-owner"></p>
+        </div>
+        <div class="info-block">
+          <h4>Store Address</h4>
+          <p id="store-address"></p>
+        </div>
+        <div class="info-block">
+          <h4>Opening Hours</h4>
+          <p id="store-hours"></p>
+        </div>
+        <div class="info-block">
+          <h4>Direct Contact</h4>
+          <p id="store-contact"></p>
+        </div>
+      </div>
+
+      <div class="map-frame">
+        <iframe
+          id="map-iframe"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.803792762285!2d72.8258333!3d18.9388528!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7d1e71c2b2c5b%3A0x3b8e8c8b8c8b8c8b!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000"
+          width="100%"
+          height="320"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Supermarket Location">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <p id="footer-copy"></p>
+      <p id="footer-owner"></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
